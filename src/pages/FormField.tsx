@@ -4,7 +4,6 @@ import type { FormFieldProps } from '../types/formTypes';
 
 
 const FormField = ({ label, name, type, value, onChange }: FormFieldProps) => {
-  // Console log to prove optimization: Only the field you type in should log this!
   console.log(`Rendering Field: ${name}`);
 
   return (
@@ -24,5 +23,4 @@ const FormField = ({ label, name, type, value, onChange }: FormFieldProps) => {
   );
 };
 
-// React.memo checks if props have changed. If not, it skips re-rendering.
 export default memo(FormField);

@@ -3,7 +3,6 @@ import FormField from './FormField';
 import type{ FormData } from '../types/formTypes';
 
 const ProjectEstimator = () => {
-  // 1. State for a large form
   const [formData, setFormData] = useState<FormData>({
     projectName: '',
     clientName: '',
@@ -13,8 +12,6 @@ const ProjectEstimator = () => {
     marketingBudget: 0,
   });
 
-  // 2. useCallback: Prevents the handleChange function from being re-created on every render.
-  // If we didn't do this, 'FormField' would re-render every time because it would think it got a "new" function.
   const handleChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     const { name, value, type } = e.target;
     

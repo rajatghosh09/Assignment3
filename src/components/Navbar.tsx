@@ -4,7 +4,6 @@ const Navbar = () => {
   return (
     <nav className="flex items-center justify-between px-8 py-4 bg-gray-900 text-white">
       
-      {/* Left Logo */}
       <div className="flex items-center gap-2">
         <div className="w-10 h-10 bg-green-500 rounded-full flex items-center justify-center font-bold">
           SW
@@ -12,7 +11,6 @@ const Navbar = () => {
         <span className="font-semibold text-lg">StopWatch</span>
       </div>
 
-      {/* Navigation Links */}
       <div className="flex gap-6">
         <NavLink
           to="/"
@@ -33,7 +31,6 @@ const Navbar = () => {
         </NavLink>
       </div>
 
-      {/* Right Logo */}
       <div className="w-10 h-10 bg-yellow-400 rounded-full flex items-center justify-center font-bold text-black">
         PE
       </div>

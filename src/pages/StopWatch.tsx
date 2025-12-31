@@ -8,10 +8,8 @@ console.log("🔁 StopWatch component rendered");
     sec: 0,
   });
 
-  // 🔹 stores interval id (no re-render)
   const intervalRef = useRef<number | null>(null);
 
-  // 🔹 stores timer values (no re-render)
   const timeRef = useRef({
     hour: 0,
     mint: 0,
@@ -40,7 +38,6 @@ console.log("🔁 StopWatch component rendered");
   const CountTimer = () => {
     let { hour, mint, sec } = timeRef.current;
 
-    // ✅ FIX: increment seconds
     sec++;
 
     if (sec === 60) {
@@ -53,13 +50,10 @@ console.log("🔁 StopWatch component rendered");
       hour++;
     }
 
-    // update ref
     timeRef.current = { hour, mint, sec };
 
-    // update UI
     setTimer(timeRef.current);
-    // console.log("ref", intervalRef);
-    console.log("⏱ Updating timeRef:", timeRef.current);
+    console.log(" timeRef:", timeRef.current);
 
     
   };
