@@ -1,7 +1,6 @@
 import { useState, useRef } from "react";
 
 const StopWatch = () => {
-console.log("🔁 StopWatch component rendered");
   const [timer, setTimer] = useState({
     hour: 0,
     mint: 0,
@@ -53,7 +52,7 @@ console.log("🔁 StopWatch component rendered");
     timeRef.current = { hour, mint, sec };
 
     setTimer(timeRef.current);
-    console.log(" timeRef:", timeRef.current);
+    // console.log(" timeRef:", timeRef.current);
 
     
   };

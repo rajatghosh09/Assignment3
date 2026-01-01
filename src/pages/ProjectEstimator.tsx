@@ -27,10 +27,9 @@ const ProjectEstimator = () => {
     console.log(formData);
   }, [formData]);
 
-  // 3. useMemo: Only re-calculates the total cost when specific numbers change.
-  // If the user types in "Project Name", this logic is SKIPPED, saving performance.
+
   const totalCost = useMemo(() => {
-    console.log('Calculating Total Cost...'); // To verify when this runs
+    console.log('Calculating Total Cost...');
     const labor = formData.hourlyRate * formData.hoursEstimated;
     const overhead = formData.softwareCost + formData.marketingBudget;
     return labor + overhead;
@@ -44,7 +43,6 @@ const ProjectEstimator = () => {
 
       <form onSubmit={handleSubmit} className="space-y-6">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          {/* Text Fields */}
           <FormField
             label="Project Name"
             name="projectName"
@@ -58,7 +56,6 @@ const ProjectEstimator = () => {
             onChange={handleChange}
           />
 
-          {/* Number Fields */}
           <FormField
             label="Hourly Rate ($)"
             name="hourlyRate"
@@ -89,7 +86,6 @@ const ProjectEstimator = () => {
           />
         </div>
 
-        {/* Derived Data Display */}
         <div className="mt-8 p-6 bg-blue-50 rounded-xl flex justify-between items-center border border-blue-100">
           <div>
             <p className="text-sm text-blue-600 font-semibold uppercase tracking-wide">
